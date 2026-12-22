@@ -1,0 +1,8 @@
+# AppleFlow DIRECT rules (Chinese Siri / Mandarin call screening, real IP)
+# Source: https://raw.githubusercontent.com/Kianuni/AppleFlow/main/modules/AppleFlow.module
+# Use with policy=DIRECT, placed before the AppleFlow proxy rule set
+DOMAIN-SUFFIX,guzzoni.apple.com
+DOMAIN-SUFFIX,siri.apple.com
+DOMAIN,dejavu.apple.com
+DOMAIN,sequoia.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
