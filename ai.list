@@ -68,3 +68,7 @@ DOMAIN-SUFFIX,clau.de
 # xAI / Grok
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grok.com
+# X app (Grok inside X): same exit as grok.com; twimg.com is X image CDN
+DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,twitter.com
+DOMAIN-SUFFIX,twimg.com
